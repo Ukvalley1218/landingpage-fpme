@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Tinos:wght@400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700&display=swap');
+
+
+@import "tailwindcss";
+
+@layer base {
+  .font-nunito {
+    font-family: 'Nunito Sans', sans-serif;
+  }
+}
+html{
+    scroll-behavior: smooth;
+}
+@keyframes marquee {
+  0% { transform: translateX(0%); }
+  100% { transform: translateX(-50%); }
+}
+
+.animate-marquee {
+  animation: marquee 28s linear infinite;
+}
+
+
+.pause-on-hover:active {
+  animation-play-state: paused;
+}
+
+.pause-on-hover {
+  touch-action: pan-x;
+}
