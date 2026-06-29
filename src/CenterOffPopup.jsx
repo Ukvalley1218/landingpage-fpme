@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import ceo from "./assets/img/back_book.webp";
+import ceo from "./assets/img/heroimage.png";
 
 export default function CenterOffPopup() {
   const [show, setShow] = useState(false);
@@ -102,12 +102,12 @@ export default function CenterOffPopup() {
         </button>
 
         <h2 style={title}>FDI & Property Market Evolution – UAE Real Estate Insights</h2>
-        <p style={author}>By <strong>Dr. Mamata Jain</strong></p>
+        <p style={author}>By <strong>Mamata Jain</strong></p>
 
         <img src={ceo} alt="Simplified Book" style={bookImage} />
 
         <p className="xl:-mt-0 xl:mb-4" style={description}>
-          FDI & Property Market Evolution by Dr. Mamata Jain explains how global investment transformed the UAE property market into a leading real estate hub.
+          FDI & Property Market Evolution by Mamata Jain explains how global investment transformed the UAE property market into a leading real estate hub.
         </p>
 
         <div className="button-container" style={buttonContainer}>

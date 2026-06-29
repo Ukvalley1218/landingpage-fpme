@@ -114,7 +114,7 @@ const ref = sessionStorage.getItem("reference") || "direct";
     {
       question: "Why should I trust this author?",
       answer:
-        "Authored by Dr. Mamata Dhiraj Jain, a global speaker and thought leader in real estate and FDI, the book is grounded in years of academic study and real-world insight",
+        "Authored by Mamata Dhiraj Jain, a global speaker and thought leader in real estate and FDI, the book is grounded in years of academic study and real-world insight",
     },
   ];
 
@@ -224,7 +224,7 @@ const ref = sessionStorage.getItem("reference") || "direct";
       </svg>
     `
       },
-      text: `"Dr. Mamata Jain has simplified complex concepts without losing depth. I now have a clear framework for evaluating property investments for multi-generational wealth preservation."`,
+      text: `"Mamata Jain has simplified complex concepts without losing depth. I now have a clear framework for evaluating property investments for multi-generational wealth preservation."`,
     },
     {
       name: "Anil Kapoor",
@@ -1075,7 +1075,7 @@ const MarqueeContent = () => {
               </h2>
 
               <span className="text-[24px] sm:text-[27px] font-bold text-[#5B3EA8]">
-                Dr. Mamata Dhiraj Jain
+                Mamata Dhiraj Jain
               </span>
 
               <ul className="list-disc pl-6 space-y-3 text-[16px] sm:text-[18px] text-black text-left">
@@ -1094,7 +1094,7 @@ const MarqueeContent = () => {
                 </li>
 
                 <li>
-                  A TEDx Speaker, Dr. Mamata has been honoured with several prestigious awards, including the Iconic Power Couple of the UAE by India Today Group, the NewsX Shakti Award 2025, and the ET Indo Global Leader Award 2025.
+                  A TEDx Speaker, Mamata has been honoured with several prestigious awards, including the Iconic Power Couple of the UAE by India Today Group, the NewsX Shakti Award 2025, and the ET Indo Global Leader Award 2025.
                 </li>
               </ul>
             </div>
@@ -1116,7 +1116,7 @@ const MarqueeContent = () => {
           Beyond the Book: A Legacy of Impact
         </center>
         <center className="text-[16px] sm:text-[18px] lg:text-[20px] text-justify text-white mt-5 leading-relaxed">
-          Dr. Mamata Dhiraj Jain has been recognised for her academic excellence
+          Mamata Dhiraj Jain has been recognised for her academic excellence
           and pioneering innovations in real estate. She earned her{" "}
           <span className="text-[#FFD700] font-bold">PhD in 2025 </span>
           for groundbreaking research on FDI and the evolution of Dubai's Property Market, establishing her as a thought leader in the industry.
@@ -1882,7 +1882,7 @@ const MarqueeContent = () => {
                         the World</span>
                     </h2>
                     <p className="text-[14px] lg:text-[16px] text-[#000000BF] leading-relaxed mt-4 lg:mt-6 text-center lg:text-left">
-                      By following Dr. Mamata Jain's proven systems, investors are now
+                      By following Mamata Jain's proven systems, investors are now
                       creating income that works for them, not because of them.
                     </p>
                   </div>
@@ -2399,7 +2399,7 @@ const MarqueeContent = () => {
                 className="hover:text-yellow-400 cursor-pointer"
               >
                 {" "}
-                Dr. Mamata Dhiraj Jain.{" "}
+                Mamata Dhiraj Jain.{" "}
               </a>
               All Rights Reserved.
             </p>

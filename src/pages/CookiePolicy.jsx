@@ -14,7 +14,7 @@ function CookiePolicy() {
 
     {/* ---------------- Organisation Details ---------------- */}
     <section className="mb-8">
-      <p><strong>Owner Name:</strong> Dr. Mamata Dhiraj Jain</p>
+      <p><strong>Owner Name:</strong> Mamata Dhiraj Jain</p>
       <p>
         <strong>Website:</strong>{" "}
         <a href="https://DrMamataJain.com" target="_blank" rel="noreferrer" className="text-blue-600 hover:underline">
@@ -177,7 +177,7 @@ function CookiePolicy() {
 
       <p className="mt-4">
  © {new Date().getFullYear()}
-                        <a href="https://drmamatajain.com/" target="blank" className="hover:text-blue-600 cursor-pointer"> Dr. Mamata Dhiraj Jain. </a>
+                        <a href="https://drmamatajain.com/" target="blank" className="hover:text-blue-600 cursor-pointer"> Mamata Dhiraj Jain. </a>
                         All Rights Reserved.      </p>
     </footer>
 
